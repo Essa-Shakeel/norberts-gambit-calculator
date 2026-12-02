@@ -1,0 +1,11 @@
+{
+  "features": [
+    "Sizes the DLR purchase in whole shares after the buy commission",
+    "Shows the USD you receive from the DLR.U sale and the effective CAD per USD rate",
+    "Compares the cost against mid-market with your bank's FX spread",
+    "Finds the break-even amount where Norbert's Gambit and the bank cost the same",
+    "Line chart of both costs from $500 to $50,000"
+  ],
+  "how": "Shares bought are `floor((CAD - commission) / ask)`. USD received is `shares x bid - commission`. Cost against mid is `converted CAD - USD x mid`, and the bank cost is `CAD x spread`. Break-even is `commission x (r + mid) / (spread - (1 - r))` with `r = bid x mid / ask`.",
+  "topics": ["norberts-gambit", "currency-exchange", "dlr", "personal-finance"]
+}

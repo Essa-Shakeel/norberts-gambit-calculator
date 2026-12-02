@@ -1,0 +1,14 @@
+{
+  "name": "norberts-gambit-calculator",
+  "version": "1.0.0",
+  "description": "Convert CAD to USD cheaply: compare Norbert's Gambit with your bank's FX spread.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Essa Shakeel (https://www.essashakeel.com)",
+  "homepage": "https://essa-shakeel.github.io/norberts-gambit-calculator/",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "npx --yes serve ."
+  }
+}
